@@ -27,8 +27,8 @@ Registre também o Facade no mesmo arquivo
 
 Execute o comando abaixo para publicar os arquivos necessários para a configuração do painel
 
-$ php artisan vendor:publish --provider="Package\Firmino\Apidoc\Providers\ApiDocServiceProvider"
+<pre>$ php artisan vendor:publish --provider="Package\Firmino\Apidoc\Providers\ApiDocServiceProvider"</pre>
 
 **Rode as migrações**
 
-$ php artisan migrate
+<pre>$ php artisan migrate</pre>
